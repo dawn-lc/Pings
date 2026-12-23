@@ -630,4 +630,6 @@ dist\aot\Pings.exe smoke.json --once --no-color                     # Smoke test
 
 ## 许可证
 
-见 [LICENSE.txt](LICENSE.txt)。
+本项目采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE.txt)。该许可属于 source-available 自定义许可，不是 OSI 认可的开源许可证。
+
+第三方依赖（包括 MailKit、Spectre.Console 等）仍适用各自许可证。
